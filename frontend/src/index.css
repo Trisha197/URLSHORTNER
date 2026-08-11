@@ -1,0 +1,125 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0a1128; /* deep navy blue */
+  background: radial-gradient(circle at 20% 30%, #1a2a6c, #0a1128 80%);
+  padding: 1rem;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 2rem;
+  padding: 2.5rem 2rem;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+/* Brand name */
+.brand {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, #f9ca24, #f6b93b); /* lemon yellow */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.25rem;
+}
+
+.sub {
+  color: #ff6b81; /* baby pink */
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 1.8rem;
+}
+
+/* Input field */
+.url-input {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border: none;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font-size: 1rem;
+  outline: 2px solid transparent;
+  transition: 0.3s;
+  margin-bottom: 1.2rem;
+}
+
+.url-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+.url-input:focus {
+  outline-color: #f9ca24;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Button */
+.shorten-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 50px;
+  background: #f9ca24;
+  color: #0a1128;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 6px 20px rgba(249, 202, 36, 0.3);
+}
+.shorten-btn:hover {
+  transform: scale(1.02);
+  background: #f6b93b;
+  box-shadow: 0 8px 28px rgba(249, 202, 36, 0.5);
+}
+.shorten-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Result box */
+.result-box {
+  margin-top: 1.8rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 107, 129, 0.2);
+  word-break: break-all;
+}
+
+.result-box a {
+  color: #ff6b81;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.result-box a:hover {
+  color: #f9ca24;
+  text-decoration: underline;
+}
+
+.error {
+  color: #ff6b81;
+  margin-top: 1rem;
+  font-weight: 500;
+}
